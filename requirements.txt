@@ -1,0 +1,13 @@
+# Node.js Dependencies (equivalent to requirements.txt)
+express
+axios
+better-sqlite3
+node-cron
+cheerio
+yaml
+date-fns
+react
+vite
+tailwindcss
+motion
+lucide-react

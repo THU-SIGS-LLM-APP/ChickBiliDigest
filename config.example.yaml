@@ -1,0 +1,22 @@
+# Example Configuration (Reference)
+# Note: The actual app stores these in SQLite for dynamic updates via the UI.
+
+preferences:
+  tags:
+    - "科技"
+    - "数码"
+    - "编程"
+  creators:
+    - "老师好我叫何同学"
+    - "影视飓风"
+  keywords:
+    - "AI"
+    - "TypeScript"
+    - "React"
+  negativeKeywords:
+    - "标题党"
+    - "营销号"
+  excludedCreators:
+    - "垃圾搬运工"
+  fetchTime: "09:00"
+  maxResults: 10

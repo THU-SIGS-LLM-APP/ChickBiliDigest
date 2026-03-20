@@ -1,0 +1,5 @@
+{
+  "name": "BiliDigest",
+  "description": "A production-style personal Bilibili video recommender service with automated fetching, ranking, and daily digests.",
+  "requestFramePermissions": []
+}
